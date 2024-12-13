@@ -5,6 +5,7 @@ Welcome to the php-wp-plugin-dev wiki!
 # Action Hooks
 ## List of action hooks
 1. admin_notices
+2. wp_dashboard_setup
 
 ### 1. admin_notices
 used to show notices in admin dashboard and following are the types of the admin notices
@@ -15,6 +16,8 @@ used to show notices in admin dashboard and following are the types of the admin
 
 #### usage
 `<div class="notice notice-success is-dismissible"><p>success notice</p></div>`
+
+### wp_dashboard_setup
 
 # Filter Hooks
 ## List of filter hooks
