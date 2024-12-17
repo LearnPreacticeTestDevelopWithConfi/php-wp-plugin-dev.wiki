@@ -26,7 +26,19 @@ callback will use wp function `wp_add_dashboard_widget` with following three man
 3. callback which actually return markup for the widget
 
 ### 3. shortcode
-A shortcode is a simple code snippet enclosed in square brackets that you can insert into your WordPress posts, pages, or text widgets and custom post types to add specific content or functionality. It's a way to add complex elements without needing to write a lot of HTML or PHP code
+A shortcode is a simple code snippet enclosed in square brackets that you can insert into your WordPress posts, pages, or text widgets and custom post types to add specific content or functionality. It's a way to add complex elements without needing to write a lot of HTML or PHP code. Generally used to add content or functionality for the following purpose
+1. Embedding media e.g Video and Audio
+2. Creating Gallery
+3. Adding Buttons
+4. Display Forms
+5. Custom Content
+
+#### How Shortcodes Work
+1. Creation: Shortcodes are typically created by plugins or themes.   
+2. Insertion: You insert the shortcode into your content.   
+3. Processing: WordPress recognizes the shortcode and processes it.   
+4. Output: The processed content is displayed on your website.
+
 
 # Filter Hooks
 ## List of filter hooks
