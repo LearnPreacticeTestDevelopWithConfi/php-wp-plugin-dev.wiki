@@ -17,7 +17,12 @@ used to show notices in admin dashboard and following are the types of the admin
 #### usage
 `<div class="notice notice-success is-dismissible"><p>success notice</p></div>`
 
-### wp_dashboard_setup
+### 2. wp_dashboard_setup
+callback will use wp function `wp_add_dashboard_widget` with following three mandatory parameter
+
+1. widget id
+2. widget name
+3. callback which actually return markup for the widget
 
 # Filter Hooks
 ## List of filter hooks
